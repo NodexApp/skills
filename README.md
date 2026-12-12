@@ -12,8 +12,8 @@ npx skills@latest add NodexApp/skills
 Install this exact release:
 
 ```sh
-npx skills@latest add https://github.com/NodexApp/skills/tree/v0.6.4
+npx skills@latest add https://github.com/NodexApp/skills/tree/v0.6.5
 ```
 
-This artifact matches Nodex 0.6.4. The Skill requires the local Nodex CLI
+This artifact matches Nodex 0.6.5. The Skill requires the local Nodex CLI
 and Core; it does not provide remote access to a user's local Nodex data.
